@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\admin_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:admin_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|c:\\users\\pasindu lakshan\\desktop\\2023-icts-72\\second year\\1st semester\\project\\hotel management system final\\hotel_management_system\\adminmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:adminmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\customerdataview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:customerdataview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\customerdataview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:customerdataview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\adminmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:adminmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\admin_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:admin_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_PASINDU_LAKSHAN_DESKTOP_HOTEL_MANAGEMENT_SYSTEM_HOTEL_MANAGEMENT_SYSTEM_HOTEL_MANAGEMENT_SYSTEM_HOTELDATABASE.MDF/True/SqlTable/dbo.Admins.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\roommanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:roommanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\roommanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAFFBA69-07F5-4AB8-8C13-9531BBAF0654}|Hotel_Management_System.csproj|solutionrelative:roommanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 70,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Admin_Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Admin_Dashboard.cs",
+              "RelativeDocumentMoniker": "Admin_Dashboard.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Admin_Dashboard.cs",
+              "RelativeToolTip": "Admin_Dashboard.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T14:54:01.514Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminManagement.cs",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\AdminManagement.cs",
+              "RelativeDocumentMoniker": "AdminManagement.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\AdminManagement.cs",
+              "RelativeToolTip": "AdminManagement.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAkwDgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T16:48:51.769Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerDataView.cs",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\CustomerDataView.cs",
+              "RelativeDocumentMoniker": "CustomerDataView.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\CustomerDataView.cs",
+              "RelativeToolTip": "CustomerDataView.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAkwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T07:43:56.307Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Main.cs*",
+              "RelativeToolTip": "Main.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T09:58:36.012Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Admin.cs",
+              "RelativeDocumentMoniker": "Admin.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Admin.cs",
+              "RelativeToolTip": "Admin.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAIAwwCwAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T10:50:37.751Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Customer.cs",
+              "RelativeToolTip": "Customer.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAApwOYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T18:36:17.518Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Main.cs [Design]*",
+              "RelativeToolTip": "Main.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-12T04:50:00.242Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerDataView.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\CustomerDataView.cs",
+              "RelativeDocumentMoniker": "CustomerDataView.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\Hotel Management System Final\\Hotel_Management_System\\CustomerDataView.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Hotel Management System Final\\Hotel_Management_System\\CustomerDataView.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T07:36:59.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\Hotel Management System Final\\Hotel_Management_System\\Customer.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Hotel Management System Final\\Hotel_Management_System\\Customer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T18:13:32.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminManagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\AdminManagement.cs",
+              "RelativeDocumentMoniker": "AdminManagement.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\Hotel Management System Final\\Hotel_Management_System\\AdminManagement.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Hotel Management System Final\\Hotel_Management_System\\AdminManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-15T18:28:37.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Admin.cs",
+              "RelativeDocumentMoniker": "Admin.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\Hotel Management System Final\\Hotel_Management_System\\Admin.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Hotel Management System Final\\Hotel_Management_System\\Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T10:21:57.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Admin_Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Admin_Dashboard.cs",
+              "RelativeDocumentMoniker": "Admin_Dashboard.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Admin_Dashboard.cs [Design]",
+              "RelativeToolTip": "Admin_Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T14:30:48.843Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Booking.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\Booking.cs",
+              "RelativeDocumentMoniker": "Booking.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\Hotel Management System Final\\Hotel_Management_System\\Booking.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Hotel Management System Final\\Hotel_Management_System\\Booking.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T14:39:42.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "dbo.Admins.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_PASINDU_LAKSHAN_DESKTOP_HOTEL_MANAGEMENT_SYSTEM_HOTEL_MANAGEMENT_SYSTEM_HOTEL_MANAGEMENT_SYSTEM_HOTELDATABASE.MDF/True/SqlTable/dbo.Admins.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_PASINDU_LAKSHAN_DESKTOP_HOTEL_MANAGEMENT_SYSTEM_HOTEL_MANAGEMENT_SYSTEM_HOTEL_MANAGEMENT_SYSTEM_HOTELDATABASE.MDF/True/SqlTable/dbo.Admins.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-08-17T15:55:54.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoomManagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\RoomManagement.cs",
+              "RelativeDocumentMoniker": "RoomManagement.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\Hotel Management System\\Hotel Management System\\Hotel_Management_System\\RoomManagement.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Hotel Management System\\Hotel Management System\\Hotel_Management_System\\RoomManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T13:08:06.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RoomManagement.cs",
+              "DocumentMoniker": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\RoomManagement.cs",
+              "RelativeDocumentMoniker": "RoomManagement.cs",
+              "ToolTip": "C:\\Users\\Pasindu Lakshan\\Desktop\\2023-ICTS-72\\Second Year\\1st Semester\\Project\\Hotel Management System Final\\Hotel_Management_System\\RoomManagement.cs",
+              "RelativeToolTip": "RoomManagement.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAtwIIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T13:13:36.18Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
